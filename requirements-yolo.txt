@@ -1,0 +1,4 @@
+# Dependensi opsional untuk backend YOLOv8 anime-face.
+# Pemasangannya jauh lebih besar daripada requirements.txt karena PyTorch/Ultralytics.
+ultralytics>=8.2.0,<9.0.0
+huggingface-hub>=0.24.0

@@ -1,0 +1,152 @@
+Waktu mulai: 2026-12-08 23:48:00
+== Memuat dataset & ekstraksi fitur LBP ==
+Kelas 'marah': 200 citra
+Kelas 'netral': 160 citra
+Kelas 'sedih': 108 citra
+Kelas 'senang': 260 citra
+Kelas 'terkejut': 146 citra
+Total: 874 citra | dimensi fitur: 4096
+Baseline tebak-kelas-terbanyak: 29.7% | peluang acak: 20.0%
+
+Data latih: 699 | Data uji: 175
+
+== Mencari k terbaik (5-fold CV pada data latih, jarak chi-square) ==
+k= 1 -> akurasi CV 39.92%
+k= 3 -> akurasi CV 37.77%
+k= 5 -> akurasi CV 38.91%
+k= 7 -> akurasi CV 38.77%
+k= 9 -> akurasi CV 39.20%
+k=11 -> akurasi CV 38.92%
+k=13 -> akurasi CV 37.92%
+k=15 -> akurasi CV 38.64%
+
+k terbaik = 1
+
+== Hasil pada data uji ==
+Akurasi: 43.43%
+Balanced accuracy: 42.59% | Macro-F1: 41.43%
+
+              precision    recall  f1-score   support
+
+       marah       0.53      0.50      0.51        40
+      netral       0.34      0.31      0.33        32
+       sedih       0.42      0.59      0.49        22
+      senang       0.48      0.52      0.50        52
+    terkejut       0.29      0.21      0.24        29
+
+    accuracy                           0.43       175
+   macro avg       0.41      0.43      0.41       175
+weighted avg       0.43      0.43      0.43       175
+
+Salah prediksi: 99 dari 175 citra uji -> D:\Tugas Kuliah\Pengenalan Pola - Semester 5\proyek-ekspresi-animasi-auto-revisi-perbaikan\proyek-ekspresi-animasi\hasil_klasifikasi\salah_prediksi.csv
+  [SALAH] sedih/makeine_sedih_007.png: asli=sedih, prediksi=senang
+  [SALAH] netral/makeine_netral_001.png: asli=netral, prediksi=sedih
+  [SALAH] netral/86_netral_011.png: asli=netral, prediksi=sedih
+  [SALAH] marah/makeine_marah_022.png: asli=marah, prediksi=senang
+  [SALAH] sedih/86_sedih_016.png: asli=sedih, prediksi=senang
+  [SALAH] terkejut/makeine_terkejut_071.png: asli=terkejut, prediksi=netral
+  [SALAH] senang/makeine_senang_072.png: asli=senang, prediksi=netral
+  [SALAH] marah/86_marah_059.png: asli=marah, prediksi=sedih
+  [SALAH] terkejut/86_terkejut_005.png: asli=terkejut, prediksi=netral
+  [SALAH] senang/makeine_senang_018.png: asli=senang, prediksi=terkejut
+  [SALAH] netral/makeine_netral_004.png: asli=netral, prediksi=terkejut
+  [SALAH] senang/makeine_senang_065.png: asli=senang, prediksi=netral
+  [SALAH] senang/86_senang_012.png: asli=senang, prediksi=sedih
+  [SALAH] marah/makeine_marah_065.png: asli=marah, prediksi=terkejut
+  [SALAH] terkejut/makeine_terkejut_059.png: asli=terkejut, prediksi=senang
+  [SALAH] netral/makeine_netral_049.png: asli=netral, prediksi=senang
+  [SALAH] senang/makeine_senang_009.png: asli=senang, prediksi=sedih
+  [SALAH] senang/86_senang_093.png: asli=senang, prediksi=marah
+  [SALAH] marah/86_marah_103.png: asli=marah, prediksi=netral
+  [SALAH] terkejut/86_terkejut_050.png: asli=terkejut, prediksi=sedih
+  [SALAH] terkejut/makeine_terkejut_067.png: asli=terkejut, prediksi=netral
+  [SALAH] netral/86_netral_007.png: asli=netral, prediksi=senang
+  [SALAH] netral/makeine_netral_007.png: asli=netral, prediksi=terkejut
+  [SALAH] marah/86_marah_122.png: asli=marah, prediksi=sedih
+  [SALAH] netral/86_netral_039.png: asli=netral, prediksi=senang
+  [SALAH] terkejut/makeine_terkejut_006.png: asli=terkejut, prediksi=senang
+  [SALAH] terkejut/makeine_terkejut_027.png: asli=terkejut, prediksi=senang
+  [SALAH] netral/86_netral_003.png: asli=netral, prediksi=marah
+  [SALAH] marah/86_marah_049.png: asli=marah, prediksi=senang
+  [SALAH] netral/86_netral_038.png: asli=netral, prediksi=senang
+  [SALAH] senang/86_senang_084.png: asli=senang, prediksi=marah
+  [SALAH] netral/86_netral_082.png: asli=netral, prediksi=senang
+  [SALAH] terkejut/makeine_terkejut_034.png: asli=terkejut, prediksi=sedih
+  [SALAH] senang/makeine_senang_024.png: asli=senang, prediksi=netral
+  [SALAH] senang/86_senang_095.png: asli=senang, prediksi=marah
+  [SALAH] senang/makeine_senang_022.png: asli=senang, prediksi=marah
+  [SALAH] senang/86_senang_002.png: asli=senang, prediksi=netral
+  [SALAH] senang/86_senang_035.png: asli=senang, prediksi=sedih
+  [SALAH] marah/makeine_marah_066.png: asli=marah, prediksi=terkejut
+  [SALAH] senang/makeine_senang_029.png: asli=senang, prediksi=netral
+  [SALAH] senang/makeine_senang_073.png: asli=senang, prediksi=sedih
+  [SALAH] terkejut/86_terkejut_051.png: asli=terkejut, prediksi=netral
+  [SALAH] terkejut/86_terkejut_012.png: asli=terkejut, prediksi=netral
+  [SALAH] netral/86_netral_042.png: asli=netral, prediksi=senang
+  [SALAH] sedih/makeine_sedih_018.png: asli=sedih, prediksi=senang
+  [SALAH] sedih/86_sedih_058.png: asli=sedih, prediksi=marah
+  [SALAH] senang/makeine_senang_046.png: asli=senang, prediksi=terkejut
+  [SALAH] marah/86_marah_051.png: asli=marah, prediksi=senang
+  [SALAH] netral/86_netral_090.png: asli=netral, prediksi=senang
+  [SALAH] terkejut/makeine_terkejut_061.png: asli=terkejut, prediksi=netral
+  [SALAH] terkejut/makeine_terkejut_003.png: asli=terkejut, prediksi=netral
+  [SALAH] terkejut/makeine_terkejut_032.png: asli=terkejut, prediksi=senang
+  [SALAH] senang/makeine_senang_048.png: asli=senang, prediksi=terkejut
+  [SALAH] sedih/86_sedih_008.png: asli=sedih, prediksi=senang
+  [SALAH] marah/makeine_marah_003.png: asli=marah, prediksi=senang
+  [SALAH] marah/makeine_marah_024.png: asli=marah, prediksi=terkejut
+  [SALAH] marah/makeine_marah_061.png: asli=marah, prediksi=sedih
+  [SALAH] senang/makeine_senang_034.png: asli=senang, prediksi=terkejut
+  [SALAH] marah/makeine_marah_048.png: asli=marah, prediksi=terkejut
+  [SALAH] netral/86_netral_053.png: asli=netral, prediksi=marah
+  [SALAH] senang/makeine_senang_035.png: asli=senang, prediksi=netral
+  [SALAH] netral/makeine_netral_052.png: asli=netral, prediksi=senang
+  [SALAH] sedih/86_sedih_063.png: asli=sedih, prediksi=marah
+  [SALAH] netral/86_netral_070.png: asli=netral, prediksi=senang
+  [SALAH] netral/makeine_netral_031.png: asli=netral, prediksi=sedih
+  [SALAH] marah/86_marah_100.png: asli=marah, prediksi=netral
+  [SALAH] senang/86_senang_016.png: asli=senang, prediksi=marah
+  [SALAH] senang/86_senang_024.png: asli=senang, prediksi=terkejut
+  [SALAH] netral/makeine_netral_012.png: asli=netral, prediksi=senang
+  [SALAH] terkejut/86_terkejut_001.png: asli=terkejut, prediksi=marah
+  [SALAH] senang/86_senang_074.png: asli=senang, prediksi=sedih
+  [SALAH] marah/makeine_marah_033.png: asli=marah, prediksi=sedih
+  [SALAH] terkejut/makeine_terkejut_062.png: asli=terkejut, prediksi=sedih
+  [SALAH] senang/makeine_senang_113.png: asli=senang, prediksi=marah
+  [SALAH] sedih/makeine_sedih_031.png: asli=sedih, prediksi=marah
+  [SALAH] marah/makeine_marah_056.png: asli=marah, prediksi=sedih
+  [SALAH] netral/makeine_netral_005.png: asli=netral, prediksi=terkejut
+  [SALAH] terkejut/makeine_terkejut_057.png: asli=terkejut, prediksi=netral
+  [SALAH] marah/86_marah_021.png: asli=marah, prediksi=terkejut
+  [SALAH] senang/makeine_senang_084.png: asli=senang, prediksi=marah
+  [SALAH] marah/86_marah_058.png: asli=marah, prediksi=sedih
+  [SALAH] netral/makeine_netral_036.png: asli=netral, prediksi=terkejut
+  [SALAH] terkejut/makeine_terkejut_043.png: asli=terkejut, prediksi=senang
+  [SALAH] senang/makeine_senang_153.png: asli=senang, prediksi=marah
+  [SALAH] terkejut/86_terkejut_004.png: asli=terkejut, prediksi=senang
+  [SALAH] terkejut/makeine_terkejut_021.png: asli=terkejut, prediksi=senang
+  [SALAH] netral/86_netral_068.png: asli=netral, prediksi=marah
+  [SALAH] terkejut/86_terkejut_017.png: asli=terkejut, prediksi=senang
+  [SALAH] marah/86_marah_015.png: asli=marah, prediksi=netral
+  [SALAH] netral/86_netral_069.png: asli=netral, prediksi=marah
+  [SALAH] sedih/86_sedih_062.png: asli=sedih, prediksi=marah
+  [SALAH] senang/86_senang_090.png: asli=senang, prediksi=netral
+  [SALAH] marah/makeine_marah_002.png: asli=marah, prediksi=sedih
+  [SALAH] terkejut/makeine_terkejut_014.png: asli=terkejut, prediksi=netral
+  [SALAH] netral/makeine_netral_037.png: asli=netral, prediksi=senang
+  [SALAH] sedih/86_sedih_025.png: asli=sedih, prediksi=marah
+  [SALAH] terkejut/86_terkejut_003.png: asli=terkejut, prediksi=senang
+  [SALAH] marah/makeine_marah_052.png: asli=marah, prediksi=terkejut
+  [SALAH] terkejut/makeine_terkejut_072.png: asli=terkejut, prediksi=senang
+
+5-Fold CV: rata-rata 45.08%
+10-Fold CV: rata-rata 45.65%
+(Catatan: frame yang mirip dari adegan sama dapat bocor antar lipatan, angka CV bisa sedikit optimis.)
+
+== Uji leave-one-anime-out (latih di anime lain, uji di anime ini) ==
+  uji=86           n= 444 akurasi= 19.4% | baseline kelas terbanyak= 28.8%
+  uji=makeine      n= 430 akurasi= 17.7% | baseline kelas terbanyak= 35.8%
+
+Confusion matrix disimpan: D:\Tugas Kuliah\Pengenalan Pola - Semester 5\proyek-ekspresi-animasi-auto-revisi-perbaikan\proyek-ekspresi-animasi\confusion_matrix.png
+Model disimpan (dilatih pada seluruh 874 citra): D:\Tugas Kuliah\Pengenalan Pola - Semester 5\proyek-ekspresi-animasi-auto-revisi-perbaikan\proyek-ekspresi-animasi\model_knn.pkl
+Log eksekusi disimpan: D:\Tugas Kuliah\Pengenalan Pola - Semester 5\proyek-ekspresi-animasi-auto-revisi-perbaikan\proyek-ekspresi-animasi\hasil_klasifikasi\log_eksekusi.txt

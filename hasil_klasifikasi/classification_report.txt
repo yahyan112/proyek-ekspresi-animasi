@@ -1,0 +1,14 @@
+k terbaik = 1
+Akurasi data uji = 43.43%
+
+              precision    recall  f1-score   support
+
+       marah       0.53      0.50      0.51        40
+      netral       0.34      0.31      0.33        32
+       sedih       0.42      0.59      0.49        22
+      senang       0.48      0.52      0.50        52
+    terkejut       0.29      0.21      0.24        29
+
+    accuracy                           0.43       175
+   macro avg       0.41      0.43      0.41       175
+weighted avg       0.43      0.43      0.43       175

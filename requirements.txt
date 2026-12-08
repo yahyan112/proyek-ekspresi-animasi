@@ -1,0 +1,8 @@
+numpy
+opencv-python>=4.8,<5   # OpenCV 5 tidak lagi menyertakan cv2.CascadeClassifier
+scikit-image
+scikit-learn
+matplotlib
+joblib
+openpyxl
+psutil

@@ -1,0 +1,38 @@
+# Python cache / virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated outputs
+katalog_dataset.xlsx
+model_knn.pkl
+confusion_matrix.png
+hasil_crop/*
+!hasil_crop/.gitkeep
+hasil_deteksi/*
+!hasil_deteksi/.gitkeep
+hasil_eksperimen/*
+!hasil_eksperimen/.gitkeep
+models/*.pt
+models/*.pth
+models/*.onnx
+hasil_benchmark/*
+!hasil_benchmark/.gitkeep
+dataset/*
+!dataset/.gitkeep
+dataset/*/*
+!dataset/*/.gitkeep
+screenshot_mentah/*
+!screenshot_mentah/.gitkeep
+
+# Fitur hasil ekspor (CSV besar)
+hasil_fitur_lbp/*
+!hasil_fitur_lbp/.gitkeep
+
+# Bobot model dan berkas pihak ketiga
+models/*
+!models/.gitkeep
+*.pt
+*.onnx
+lbpcascade_animeface.xml
