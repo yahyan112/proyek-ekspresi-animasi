@@ -363,6 +363,4 @@ Hasil disimpan ke `hasil_eksperimen/hasil_eksperimen.csv` dan log proses ke `has
 - Hasil deteksi wajah perlu ditinjau manual. Kesepakatan antara Cascade dan YOLO bukan bukti bahwa deteksi tersebut benar.
 
 Untuk backend YOLO, bobot model diambil dari repositori <https://huggingface.co/Fuyucchi/yolov8_animeface>. Panduan proyek mencatat lisensi AGPL-3.0 pada repositori tersebut. Periksa ketentuan lisensi sebelum mendistribusikan atau menggunakannya dalam produk komersial.
-#   p r o y e k - e k s p r e s i - a n i m a s i 
- 
- 
+#
